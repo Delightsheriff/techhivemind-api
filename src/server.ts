@@ -39,7 +39,7 @@ process.on("SIGINT", async () => {
   } else {
     logger.info("Redis client was already closed");
   }
-
+  // Close database connection 
   await closeDbConnection();
   logger.info("Database connection closed");
   process.exit(0);
